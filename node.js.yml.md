@@ -21,5 +21,3 @@ Este archivo es un archivo de configuración para una acción de GitHub llamada 
    - `git fetch`, `git reset`, `git add`, `git commit`, `git push`: Estos pasos realizan una serie de comandos `git` para actualizar el archivo `README.md` con la información más reciente y luego realizar un commit y un push al repositorio remoto.
 
 En resumen, este archivo de configuración establece una acción de GitHub que se ejecutará automáticamente cada 12 horas o manualmente a través de la interfaz de usuario. La acción clonará el repositorio, configurará el entorno de Node.js, instalará las dependencias, obtendrá los últimos cambios, actualizará el archivo `README.md` y realizará un commit y un push al repositorio remoto.
-
-Espe
